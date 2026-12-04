@@ -2,7 +2,7 @@
 
 A curated AI Tools Directory featuring **48+ AI tools** across 8 categories with instant search, pricing filters, side-by-side comparison, bookmarks, and dark/light themes.
 
-Repository: https://github.com/Ajithnaik123/Akeera-AI
+Repository: https://github.com/Ajithnaik123/Akeera_Ai
 
 ## Features
 
